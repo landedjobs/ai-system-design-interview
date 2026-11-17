@@ -2,6 +2,8 @@
 
 [All designs](../README.md#the-15-designs) · [Answer framework](../framework.md) · [Numbers to know](../numbers.md)
 
+**Asked at:** Scale AI (FDE, guide updated Oct 2026, second-hand, [source](https://www.aced.io/guides/scale-ai-forward-deployed-engineer-interview)); Databricks (FDE, Aug 2026, second-hand, [source](https://rungcode.io/loops/databricks)) · [all reports](../where-asked.md)
+
 **Difficulty:** Medium · **Key trade-off:** eval coverage and statistical power vs the cost and time of every run · **Round length:** 45 min
 
 > All numbers here are back-of-envelope estimates with the assumptions written out. Swap in the interviewer's numbers and redo the math out loud. That is the skill being tested.

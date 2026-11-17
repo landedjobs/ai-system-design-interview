@@ -2,6 +2,8 @@
 
 [All designs](../README.md#the-15-designs) · [Answer framework](../framework.md) · [Numbers to know](../numbers.md)
 
+**Asked at:** Sierra (Agent Engineer, take-home, ~2024, first-person, [source](https://www.aced.io/experiences/sierra-ai-machine-learning-engineer-interview-8549fc)) · [all reports](../where-asked.md)
+
 **Difficulty:** Medium · **Key trade-off:** automation rate vs policy safety · **Round length:** 45 min
 
 > All numbers here are back-of-envelope estimates with the assumptions written out. Swap in the interviewer's numbers and redo the math out loud. That is the skill being tested.

@@ -2,6 +2,8 @@
 
 [All designs](../README.md#the-15-designs) · [Answer framework](../framework.md) · [Numbers to know](../numbers.md)
 
+**Asked at:** Meta (senior ML engineer, ~Jan 2026, first-person, [source](https://www.aced.io/experiences/meta-facebook-senior-machine-learning-engineer-interview-8719a7)) · [all reports](../where-asked.md)
+
 **Difficulty:** Hard · **Key trade-off:** LLM quality gains vs a 200 ms, 15k QPS serving budget · **Round length:** 45 min
 
 > All numbers here are back-of-envelope estimates with the assumptions written out. Swap in the interviewer's numbers and redo the math out loud. That is the skill being tested.

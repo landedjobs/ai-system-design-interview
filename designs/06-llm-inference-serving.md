@@ -2,6 +2,8 @@
 
 [All designs](../README.md#the-15-designs) · [Answer framework](../framework.md) · [Numbers to know](../numbers.md)
 
+**Asked at:** Anthropic (software engineer, 2026, second-hand, [source](https://interviewing.io/anthropic-interview-questions)); xAI (engineering loop, guide updated Oct 2026, second-hand, [source](https://www.aced.io/blog/xai-interview-process)) · [all reports](../where-asked.md)
+
 **Difficulty:** Hard · **Key trade-off:** throughput (big batches, cheap tokens) vs per-user latency (TTFT and time per output token) · **Round length:** 45 min
 
 > All numbers here are back-of-envelope estimates with the assumptions written out. Swap in the interviewer's numbers and redo the math out loud. That is the skill being tested.

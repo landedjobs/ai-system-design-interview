@@ -2,6 +2,8 @@
 
 [All designs](../README.md#the-15-designs) · [Answer framework](../framework.md) · [Numbers to know](../numbers.md)
 
+**Asked at:** American Express (AI Engineer, May 2026, first-person, follow-up to a RAG prompt, [source](https://www.screna.ai/experience/518bde68-3f34-4b1b-a689-73790359a832)) · [all reports](../where-asked.md)
+
 **Difficulty:** Hard · **Key trade-off:** permission freshness and correctness vs retrieval recall and latency · **Round length:** 45 min
 
 > All numbers here are back-of-envelope estimates with the assumptions written out. Swap in the interviewer's numbers and redo the math out loud. That is the skill being tested.
