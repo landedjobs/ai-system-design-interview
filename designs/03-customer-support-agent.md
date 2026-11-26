@@ -181,3 +181,11 @@ Representative list. These companies build customer service agents or the platfo
 - [Writing effective tools for agents](https://www.anthropic.com/engineering/writing-tools-for-agents) (Anthropic). Tool naming, response size and error design.
 
 [Back to top](#design-a-customer-support-agent)
+
+---
+
+<!-- landed-apply-cta -->
+<table><tr><td>
+<b>⚡ <a href="https://app.landed.jobs/signup?from=github&amp;cta=github-guide-apply&amp;item=ai-system-design-interview&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=github-ai-system-design-interview&amp;utm_content=guide-apply-file">Auto-apply to AI engineer jobs that match you →</a></b><br>
+Upload your resume once. <a href="https://www.landed.jobs">landed</a> finds the roles that fit you and applies within hours of them going live, so you actually hear back.
+</td></tr></table>

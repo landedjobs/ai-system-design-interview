@@ -81,3 +81,11 @@ We looked for named-company reports for these designs and did not find one we co
 If you were asked one of these prompts, or a new one, open a PR that adds a row. Link a public source that anyone can read without logging in, give the role, date and format, and pick the evidence label honestly. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 [Back to top](#where-these-prompts-are-asked)
+
+---
+
+<!-- landed-apply-cta -->
+<table><tr><td>
+<b>⚡ <a href="https://app.landed.jobs/signup?from=github&amp;cta=github-guide-apply&amp;item=ai-system-design-interview&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=github-ai-system-design-interview&amp;utm_content=guide-apply-file">Auto-apply to AI engineer jobs that match you →</a></b><br>
+Upload your resume once. <a href="https://www.landed.jobs">landed</a> finds the roles that fit you and applies within hours of them going live, so you actually hear back.
+</td></tr></table>

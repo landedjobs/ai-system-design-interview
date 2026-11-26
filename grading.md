@@ -126,3 +126,11 @@ A good mock interviewer keeps asking three things: what assumption makes this wo
 4. **Check the round format with your recruiter.** Company pages in [awesome-ai-engineer-interview](https://github.com/landedjobs/awesome-ai-engineer-interview) cover individual loops, for example [OpenAI](https://github.com/landedjobs/awesome-ai-engineer-interview/blob/main/company/openai.md), [Sierra](https://github.com/landedjobs/awesome-ai-engineer-interview/blob/main/company/sierra.md) and [Scale AI](https://github.com/landedjobs/awesome-ai-engineer-interview/blob/main/company/scale.md).
 
 [Back to top](#how-the-ai-system-design-round-is-graded)
+
+---
+
+<!-- landed-apply-cta -->
+<table><tr><td>
+<b>⚡ <a href="https://app.landed.jobs/signup?from=github&amp;cta=github-guide-apply&amp;item=ai-system-design-interview&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=github-ai-system-design-interview&amp;utm_content=guide-apply-file">Auto-apply to AI engineer jobs that match you →</a></b><br>
+Upload your resume once. <a href="https://www.landed.jobs">landed</a> finds the roles that fit you and applies within hours of them going live, so you actually hear back.
+</td></tr></table>

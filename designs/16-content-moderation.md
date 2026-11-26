@@ -270,3 +270,11 @@ Representative list. These companies run large user-generated or AI-generated co
 - [The Santa Clara Principles](https://santaclaraprinciples.org/). Notice, appeal and transparency practices for moderation, including automated decisions.
 
 [Back to top](#design-content-moderation-with-calibrated-cascades-and-human-appeals)
+
+---
+
+<!-- landed-apply-cta -->
+<table><tr><td>
+<b>⚡ <a href="https://app.landed.jobs/signup?from=github&amp;cta=github-guide-apply&amp;item=ai-system-design-interview&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=github-ai-system-design-interview&amp;utm_content=guide-apply-file">Auto-apply to AI engineer jobs that match you →</a></b><br>
+Upload your resume once. <a href="https://www.landed.jobs">landed</a> finds the roles that fit you and applies within hours of them going live, so you actually hear back.
+</td></tr></table>
